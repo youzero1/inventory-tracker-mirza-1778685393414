@@ -27,7 +27,7 @@
 }
 
 .logoAccent {
-  color: var(--color-gold);
+  color: #ff0000;
 }
 
 .tagline {
@@ -51,7 +51,7 @@
 }
 
 .socialLink:hover {
-  color: var(--color-gold);
+  color: #ff0000;
 }
 
 .colTitle {
@@ -59,7 +59,7 @@
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--color-gold);
+  color: #ff0000;
   margin-bottom: var(--spacing-lg);
 }
 
@@ -76,7 +76,7 @@
 }
 
 .link:hover {
-  color: var(--color-gold);
+  color: #ff0000;
 }
 
 .contact {
@@ -95,7 +95,7 @@
 }
 
 a.contactItem:hover {
-  color: var(--color-gold);
+  color: #ff0000;
 }
 
 .bottom {

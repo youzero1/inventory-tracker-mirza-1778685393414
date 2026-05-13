@@ -16,7 +16,7 @@ export default function Navbar() {
     <header className={styles.header}>
       <div className={`container ${styles.inner}`}>
         <Link to="/" className={styles.logo}>
-          <Car size={28} color="var(--color-gold)" />
+          <Car size={28} color="#ff0000" />
           <span className={styles.logoText}>Auto<span className={styles.logoAccent}>Elite</span></span>
         </Link>
 

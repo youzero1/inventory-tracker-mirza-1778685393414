@@ -24,7 +24,7 @@
 }
 
 .back:hover {
-  color: var(--color-gold);
+  color: #ff0000;
 }
 
 .layout {
@@ -34,45 +34,47 @@
   align-items: start;
 }
 
-.images {
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-md);
-}
+.gallery {}
 
 .mainImage {
   width: 100%;
   border-radius: var(--radius-lg);
-  object-fit: cover;
-  aspect-ratio: 16/10;
+  overflow: hidden;
 }
 
-.thumbImage {
+.mainImage img {
   width: 100%;
-  border-radius: var(--radius-md);
-  object-fit: cover;
   aspect-ratio: 16/10;
+  object-fit: cover;
+}
+
+.thumbnails {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-sm);
+}
+
+.thumb {
+  flex: 1;
+  cursor: pointer;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.thumb img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
   opacity: 0.7;
   transition: opacity var(--transition-fast);
 }
 
-.thumbImage:hover {
+.thumb:hover img,
+.thumbActive img {
   opacity: 1;
 }
 
-.noImage {
-  width: 100%;
-  aspect-ratio: 16/10;
-  background: var(--color-bg-card);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-text-muted);
-}
-
-.details {
+.info {
   position: sticky;
   top: 90px;
 }
@@ -84,7 +86,7 @@
   margin-bottom: var(--spacing-lg);
 }
 
-.title {
+.name {
   font-size: clamp(1.75rem, 4vw, 2.5rem);
   font-weight: 700;
   color: var(--color-text-primary);
@@ -100,7 +102,7 @@
 .price {
   font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 800;
-  color: var(--color-gold);
+  color: #ff0000;
   margin-bottom: var(--spacing-lg);
 }
 
@@ -111,16 +113,16 @@
   font-size: var(--text-base);
 }
 
-.specsGrid {
+.specs {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--spacing-md);
   margin-bottom: var(--spacing-2xl);
 }
 
-.specItem {
+.spec {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: var(--spacing-sm);
   background: var(--color-bg-card);
   border: 1px solid var(--color-border);
@@ -128,9 +130,8 @@
   padding: var(--spacing-md);
 }
 
-.specIcon {
-  color: var(--color-gold);
-  margin-top: 2px;
+.spec svg {
+  color: #ff0000;
   flex-shrink: 0;
 }
 
@@ -159,7 +160,7 @@
     grid-template-columns: 1fr;
   }
 
-  .details {
+  .info {
     position: static;
   }
 }

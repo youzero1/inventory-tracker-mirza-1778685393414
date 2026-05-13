@@ -138,8 +138,8 @@ ol {
   padding: 0 var(--container-padding);
 }
 
-.gold-text {
-  color: var(--color-gold);
+.red-text {
+  color: #ff0000;
 }
 
 .sr-only {

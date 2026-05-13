@@ -28,7 +28,7 @@
 }
 
 .logoAccent {
-  color: var(--color-gold);
+  color: #ff0000;
 }
 
 .nav {
@@ -55,7 +55,7 @@
   left: 0;
   width: 0;
   height: 2px;
-  background: var(--color-gold);
+  background: #ff0000;
   transition: width var(--transition-base);
 }
 
@@ -68,7 +68,7 @@
 }
 
 .navLinkActive {
-  color: var(--color-gold);
+  color: #ff0000;
 }
 
 .navLinkActive::after {
@@ -88,8 +88,8 @@
 }
 
 .adminLink:hover {
-  color: var(--color-gold);
-  border-color: var(--color-gold);
+  color: #ff0000;
+  border-color: #ff0000;
 }
 
 .menuBtn {

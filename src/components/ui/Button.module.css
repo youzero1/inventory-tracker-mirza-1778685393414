@@ -34,15 +34,15 @@
 
 /* Variants */
 .primary {
-  background: var(--color-gold);
-  color: #0a0a0a;
-  border: 2px solid var(--color-gold);
+  background: #ff0000;
+  color: #ffffff;
+  border: 2px solid #ff0000;
 }
 
 .primary:hover:not(:disabled) {
-  background: var(--color-gold-light);
-  border-color: var(--color-gold-light);
-  box-shadow: var(--shadow-gold);
+  background: #cc0000;
+  border-color: #cc0000;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
   transform: translateY(-1px);
 }
 
@@ -54,20 +54,20 @@
 
 .secondary:hover:not(:disabled) {
   background: var(--color-bg-hover);
-  border-color: var(--color-gold);
-  color: var(--color-gold);
+  border-color: #ff0000;
+  color: #ff0000;
 }
 
 .outline {
   background: transparent;
-  color: var(--color-gold);
-  border: 2px solid var(--color-gold);
+  color: #ff0000;
+  border: 2px solid #ff0000;
 }
 
 .outline:hover:not(:disabled) {
-  background: var(--color-gold);
-  color: #0a0a0a;
-  box-shadow: var(--shadow-gold);
+  background: #ff0000;
+  color: #ffffff;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
 }
 
 .ghost {

@@ -10,7 +10,7 @@
 
 .card:hover {
   transform: translateY(-4px);
-  border-color: var(--color-gold-dark);
+  border-color: #ff0000;
   box-shadow: var(--shadow-lg);
 }
 
@@ -74,7 +74,7 @@
 .price {
   font-size: var(--text-lg);
   font-weight: 700;
-  color: var(--color-gold);
+  color: #ff0000;
   white-space: nowrap;
 }
 

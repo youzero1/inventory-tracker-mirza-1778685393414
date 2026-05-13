@@ -8,7 +8,7 @@ export default function Footer() {
       <div className={`container ${styles.inner}`}>
         <div className={styles.brand}>
           <div className={styles.logo}>
-            <Car size={24} color="var(--color-gold)" />
+            <Car size={24} color="#ff0000" />
             <span className={styles.logoText}>Auto<span className={styles.logoAccent}>Elite</span></span>
           </div>
           <p className={styles.tagline}>
